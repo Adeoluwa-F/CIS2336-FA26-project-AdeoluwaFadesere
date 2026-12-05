@@ -1,0 +1,18 @@
+header
+{
+    background-color: #C80F2E;
+    margin: 0
+}
+body
+{
+    margin: 0;
+    padding: 0;
+}
+
+header h1, header p, header ul, header a{
+  margin-top: 0;
+  color: white;
+  text-emphasis-color: ;
+  font-family: "League Gothic", Arial, sans-serif;
+}
+header h1
