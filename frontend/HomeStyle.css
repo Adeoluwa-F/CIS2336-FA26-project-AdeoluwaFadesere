@@ -100,17 +100,19 @@ header h1
 .sectionCButtons
 {
   display: flex;
-  justify-content: center;
+  width: 100%;
+  justify-content: stretch;
   flex-wrap: nowrap;
   gap: 6px;
   margin-top: 12px;
 }
 .sectionCButtons button
 {
-  flex: 0 1 auto;
+  flex: 1 1 0;
   min-width: 0;
-  padding: 6px 4px;
-  font-size: 0.75rem;
+  padding: 10px 6px;
+  font-size: 1rem;
+  text-align: center;
   background-color: #C80F2E;
   color: white;
   border: none;
