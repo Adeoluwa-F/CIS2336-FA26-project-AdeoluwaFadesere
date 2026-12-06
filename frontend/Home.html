@@ -3,23 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-    <link rel="stylesheet" href="HomeStyle.css">
+    <title>UHSugarLand</title>
+    <link rel="stylesheet" href="HomeStyle.css">z
 </head>
 <body>
     <header>
-        <div class = "hihi">
-            <img src="images/UH_WHITE_LOGO.jpg" alt="hi">
-            <h1>UHSL</h1>
+        <div class="Both">
+            <img src="images/UH_WHITE_LOGO.jpg" alt="University of Houston logo">
+            <div class="TitleAndNav" id="TitleAndNav">
+                <h1>UHSL</h1>
+                <nav>
+                    <a href="Home.html">Home</a>
+                    <a href="FAQ.html">FAQ</a>
+                    <a href="References.html">References</a>
+                    <a href="Rooms.html">Rooms</a>
+                    <a href="Services.html">Services</a>
+                    <a href="Contact.html">Contact</a>
+                </nav>
+            </div>
         </div>
-        <nav>
-            <a href="Home.html">Home</a>
-            <a href="FAQ.html">FAQ</a>
-            <a href="References.html">References</a>
-            <a href="Rooms.html">Rooms</a>
-            <a href="Services.html">Services</a>
-            <a href="Contact.html">Contact</a>
-        </nav>
     </header>
+    <div class="sectionA" id="sectionA">
+        <h2>New Student Center, New Opportunities</h2>
+        <img src="images/BuildingA.jpg" alt="Side View of Campus">
+        <p>Welcome to the UHSL Center! Various student oppurtunities are availiable to you,
+            with social events, networking oppurtunities, club activities, and more! Take time to relax after classes, or have a fun time with friends!</p>
+        <p>
+            This is the site for the UHSL Center, where you can find information about the campus, services, and more!
+        </p>
+    </div>
+    <div class="sectionB" id="sectionB">
+        <h2>Enjoy Great Dining</h2>
+        <img src="images/Neighborhood_1200x600.jpg" alt="Food Court ">
+        <p>Enjoy the variety of dining options available on campus! Multiple resturaunts and cafes are availiable to account for your personaliezed diet needs!</p>
+        <p>
+            Use your Cougar Card when shopping to gain access to student deals and skip the line with GrubHub services!
+        </p>
+    </div>
+    <div class="sectionC" id="sectionC">
+        <h2>Find your Space for Events</h2>
+        <div class="sectionCMedia" id="sectionCButton">
+            <img id="sectionCImage" src="images/Theater.jpg" alt="Theatre">
+            <div class="sectionCButtons">
+                <button type="button" data-image="images/Theater.jpg">Theatre</button>
+                <button type="button" data-image="images/ballroom.jpg">Ballroom</button>
+                <button type="button" data-image="images/astrodome.jpg">Astrodome</button>
+            </div>
+        </div>
+        <p>
+            Look through a variety of options for club events! Rooms vary in size, from small classrooms to auditoriums, whatver your needs are, we have a room for you!
+        </p>
+        <p>
+            Click the button below to find out more about the rooms availiable for events, and how to reserve them!
+        </p>
+    </div>
+    <script>
+        const sectionCImage = document.getElementById('sectionCImage');
+        document.querySelectorAll('.sectionCButtons button').forEach((button) => {
+            button.addEventListener('click', () => {
+                sectionCImage.src = button.dataset.image;
+                sectionCImage.alt = button.textContent.trim();
+            });
+        });
+    </script>
 </body>
 </html>
